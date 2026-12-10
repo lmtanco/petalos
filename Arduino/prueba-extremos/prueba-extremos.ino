@@ -26,15 +26,15 @@
 #include <Wire.h>
 #include <Adafruit_PWMServoDriver.h>
 
-#define MODO 1                 // 1 = barrido automático, 2 = manual por Serial
+#define MODO 2                 // 1 = barrido automático, 2 = manual por Serial
 
 #define CANAL      0
 #define OSCILADOR  27607362    // calibrado con osciloscopio (10/12/2026)
 #define FREQ_SERVO 50          // Hz
 
 #define PULSO_CENTRO 1500      // us
-#define PULSO_MIN     600      // us  -> si zumba, súbelo
-#define PULSO_MAX    2400      // us  -> si zumba, bájalo
+#define PULSO_MIN     550      // us  -> si zumba, súbelo
+#define PULSO_MAX    2500      // us  -> si zumba, bájalo
 
 #define LIMITE_ABS_MIN  500    // el modo manual nunca baja de aquí
 #define LIMITE_ABS_MAX 2500    // ni sube de aquí
